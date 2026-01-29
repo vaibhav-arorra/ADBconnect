@@ -7,7 +7,7 @@ CONFIG_FILE="$CONFIG_DIR/ip.conf"
 mkdir -p "$CONFIG_DIR"
 
 if [ ! -f "$CONFIG_FILE" ]; then
-    echo "192.168.68.105" > "$CONFIG_FILE"
+    echo "192.168.xx.xxx" > "$CONFIG_FILE"
 fi
 
 # Load IP from config
